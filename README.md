@@ -1,7 +1,6 @@
 # harness-lab
 
 A small, readable agent harness in plain Python (3.10+, no packages needed to run it).
-Inspired by https://www.youtube.com/watch?v=SOfSwa44Bgk
 
 ## Try it offline (scripted model, no API key)
     python3 run.py --sandbox local
